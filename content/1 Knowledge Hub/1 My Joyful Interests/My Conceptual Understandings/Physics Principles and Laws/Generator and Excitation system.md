@@ -10,7 +10,7 @@
 #### Brush excitation system
 - Here we simply take out put from the generator out put voltage, and stepdown by Excitation transformer, after stepping down, we convert this AC to DC, and that DC as rotor is rotating, DC is given through brushes
 - And that makes the coil on the rotor behave like magnet and so this makes current in generator![[Screenshot 2025-12-05 080937.jpg]]
-- that FF thing is something i don't know, i guess no need to know now, rest all is self explanotory.
+- that FF thing is something i don't know, i guess no need to know now, rest all is self explanatory.
 - 
 
 #### Brushless excitation system

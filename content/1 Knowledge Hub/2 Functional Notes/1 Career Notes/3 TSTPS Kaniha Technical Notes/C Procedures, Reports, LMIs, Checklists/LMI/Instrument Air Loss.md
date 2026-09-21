@@ -4,8 +4,7 @@
 - **DM plant is having a separate Instrument Air**
     
     - Compressor and receiver tank. Instrument air requirement for DM plant and CPU regeneration plant are directly supplied from the DM plant instrument air header near compressor house 
-    - #pending - below drawing to be done in excalidraw
-    - 
+
 
 ![[T4yoN1Z - Imgur.jpg]]
 

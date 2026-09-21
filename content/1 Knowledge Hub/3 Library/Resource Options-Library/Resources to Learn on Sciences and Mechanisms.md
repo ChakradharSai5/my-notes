@@ -16,6 +16,7 @@
 	- https://video-demos.colostate.edu/
 - Interactive Simulations for Science and Math
 	- https://phet.colorado.edu/
+- https://www.3blue1brown.com/
 ### Biology
 - https://human.biodigital.com/explore 
 	- The free plan on BioDigital allows users to explore and view interactive 3D human anatomy models up to 10 times per month and create customized views stored in a personal library with up to 5 models. It provides a basic but engaging way to learn human anatomy digitally.

@@ -9,4 +9,3 @@
     - Comes under speculative income
     - So comes as other income source, comes directly under slab
     ![[KAzybXb - Imgur 1.png]]
-![[LLA Capital gains_organized.pdf]]
