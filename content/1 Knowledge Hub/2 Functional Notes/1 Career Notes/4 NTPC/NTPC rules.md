@@ -6,8 +6,10 @@
     - SAL+CPL+OFF+OD
     - HPL+RH+OFF+C OFF
     - CL+RH+C OFF+ SAL
+    - RH can club with encashable leaves, CL can’t do this ??
     - Confirmed
 	    - CPL can club with RH
+	    - CL and RH can club simply
 - **Leaves**
 	- HPL yearly 20, given as 10 in 6 months
 	- SAL yearly 30, given as 15 in 6 months

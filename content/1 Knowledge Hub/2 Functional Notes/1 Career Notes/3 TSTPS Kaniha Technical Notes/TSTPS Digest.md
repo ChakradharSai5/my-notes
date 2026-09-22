@@ -27,3 +27,9 @@ Dated 21/04/2026
 |Saroj Kumar Nanda W11|
 |Sushanta Kumar Pradhan  W4|
 |Tankadhar Sahoo W11|
+This year 2026 results
+Due is
+Binay
+Kumud
+kanungo
+and al these 4 got promoted

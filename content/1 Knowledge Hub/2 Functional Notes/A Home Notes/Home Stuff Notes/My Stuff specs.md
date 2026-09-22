@@ -1,12 +1,23 @@
 ### Watches
 ##### Casio Edifice
 - Registered in Casio Website, 2.5 year warranty
+- ECB-10D-2A 
 - Bluetooth
 - Warranty in manual box
 ##### Casio Vintage
 - Registered in Casio Website, 2.5 year warranty
 ##### Invictus Pro Diver
 - Mechanical automatic movement![[Invictus.jpg]]
+- Steel  
+- NH35A 
+- 24 jewels for movement 
+- Band size: 22mm 
+- Crystal type: Mineral 
+- Power reserve : 41Hrs 
+- Rotor direction for widing in automatic: bi-drectional also called magic lever 
+- For manual winding: unidirectional  
+- Cyclops lens over date 
+
 ##### Fossil 
 - Leather
 ##### Samsung watch
