@@ -1,0 +1,2 @@
+- Pushkar Fair
+- A desert safari in Jaisalmer,

@@ -1,0 +1,1 @@
+![[mountain-passes-in-india-1324x1536.webp]]

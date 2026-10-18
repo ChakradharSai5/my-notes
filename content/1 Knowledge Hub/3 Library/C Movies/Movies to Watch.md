@@ -12,8 +12,12 @@
 - |**Frieren**|28 (S1)|**~11 hours**|
 - |**Monster**|74|**~30 hours**|
 - |**Fullmetal Alchemist: Brotherhood**|64|**~26 hours**|
+- Suzume 2022 Move 2hr 2min
+- 
 WADE - Indian anime, in you tube.
 Mann Pishach - Short film by Anil barve movie youtube
+
+Nanpakal Nerathu Mayakkam - Mammotty
 
 ### BOOKS
 - Salt Fat Acid Heat- Book by Samin Nosrat

@@ -3,4 +3,9 @@
 ---
 - Gulmarg is no less than switzerland
 	- https://www.instagram.com/p/C0JO2gWy422/
-- Aditya, kishore went and also ashok sir went
+	- Skiing in Gulmarg is one of the most exciting winter activities you can experience in India. Gulmarg, in Kashmir, is famous for its snow-covered mountains, beautiful scenery, and ski slopes.
+	- Aditya, kishore went and also ashok sir went
+- Camping at Himalayas
+	- Jammu and Kashmir
+	- Places: Gulmarg, Pahalgam and Sonamarg.
+- A Shikara ride on Dal Lake
