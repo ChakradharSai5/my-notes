@@ -17,7 +17,7 @@ const config: QuartzConfig = {
       tagId: "analytics: {
   provider: "google",
   tagId: "G-GBJLEEG62Q",
-},"
+},
     },
     locale: "en-US",
     baseUrl: "quartz.jzhao.xyz",
