@@ -14,8 +14,6 @@ const config: QuartzConfig = {
     enablePopovers: true,
     analytics: {
       provider: "google",
-      tagId: "analytics: {
-  provider: "google",
   tagId: "G-GBJLEEG62Q",
 },
     },
