@@ -13,7 +13,7 @@ const config: QuartzConfig = {
     enableSPA: true,
     enablePopovers: true,
     analytics: {
-      provider: "google",
+  provider: "google",
   tagId: "G-GBJLEEG62Q",
 },
     },
